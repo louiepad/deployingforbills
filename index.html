@@ -49,6 +49,12 @@ ol li{counter-increment:s;position:relative;padding:8px 0 8px 52px;border-top:2p
 ol li:first-child{border-top:0}
 ol li::before{content:counter(s);position:absolute;left:0;top:6px;width:38px;height:38px;border-radius:50%;background:var(--mint);border:4px solid var(--line);color:var(--ink);font:400 22px/30px Bangers,sans-serif;text-align:center}
 .plat.ios ol li::before{background:#9ad7ff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin:8px 0 4px;padding:10px 20px;border:4px solid var(--line);border-radius:14px;box-shadow:4px 5px 0 var(--line);background:var(--mint);color:#14111a;font:400 22px/1.1 Bangers,Impact,sans-serif;letter-spacing:1px;text-decoration:none;text-align:center}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(2px);box-shadow:2px 3px 0 var(--line)}
+.btn:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+.plat.ios .btn{background:#9ad7ff}
+.btn.soon{background:light-dark(#e3d9c6,#463c55);color:var(--soft);box-shadow:none;border-style:dashed;cursor:default}
+.btn.soon:hover{transform:none}
 .note{margin-top:12px;background:light-dark(#fff1c2,#3a3047);border-radius:12px;padding:10px 14px;font-size:15px}
 details{background:var(--paper);border:4px solid var(--line);border-radius:14px;box-shadow:4px 5px 0 var(--line);margin-bottom:14px}
 summary{cursor:pointer;padding:14px 18px;font-weight:700;min-height:44px;list-style-position:inside}
@@ -93,8 +99,12 @@ code{background:light-dark(#f1e7d2,#3a3047);padding:1px 6px;border-radius:6px;ov
       <h3>Android</h3>
       <p class="sub">Google Play closed test</p>
       <ol>
-        <li>Tap the <b>join the tester group</b> link in my message and join with the Google account your phone's Play Store uses.</li>
-        <li>Open the <b>opt-in link</b> from my message and tap <b>Accept invite</b> (or "Become a tester").</li>
+        <li>Join the tester group with the Google account your phone's Play Store uses.<br>
+          <!-- LINK: Google Group page, e.g. https://groups.google.com/g/NAME -->
+          <span class="btn soon" aria-disabled="true">Tester group: link coming soon</span></li>
+        <li>Then open the test page and tap <b>Become a tester</b> (or "Accept invite").<br>
+          <a class="btn" href="https://play.google.com/apps/testing/com.ldp.deployingforbills">Join the Android test</a><br>
+          <small>Works once Google approves the test. If it says the app isn't available yet, try again later.</small></li>
         <li>Tap <b>Download it on Google Play</b> on that page and install. Searching the Play Store won't find it yet.</li>
         <li>Play! Keep it installed for 14 days.</li>
       </ol>
@@ -105,7 +115,9 @@ code{background:light-dark(#f1e7d2,#3a3047);padding:1px 6px;border-radius:6px;ov
       <p class="sub">Apple TestFlight (optional, but very welcome)</p>
       <ol>
         <li>Install <b>TestFlight</b> from the App Store. It's Apple's app for test versions.</li>
-        <li>Open the <b>TestFlight link</b> from my message on your iPhone.</li>
+        <li>Open the TestFlight link on your iPhone.<br>
+          <!-- LINK: TestFlight public link, e.g. https://testflight.apple.com/join/XXXXXXXX -->
+          <span class="btn soon" aria-disabled="true">TestFlight: link coming soon</span></li>
         <li>Tap <b>Accept</b>, then <b>Install</b>.</li>
         <li>Play, and send me your thoughts. You can also send feedback right from TestFlight.</li>
       </ol>
